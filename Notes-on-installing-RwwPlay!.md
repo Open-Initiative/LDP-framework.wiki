@@ -13,3 +13,5 @@ Extract this file in another directory. Note that it contains hidden files on un
 
 You can then run you server by typing:  
 bin/rwweb -Dhttps.port=8443 -Dhttps.trustStore=noCA -Drww.root.container.path=*/path/to/the/root/directory/ldpwww*
+
+This server requires Java 8, and is known to work with both Oracle Java and the OpenJDK.
