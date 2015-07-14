@@ -7,7 +7,7 @@ If you want to fully understand what's going on here, here are a few resources t
 * On semantic web:
 http://www.linkeddatatools.com/
 
-* On javascript promises
+* On javascript promises:
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 * JSON-LD:
