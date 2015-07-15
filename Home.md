@@ -1,7 +1,9 @@
 Welcome to the LDP-framework wiki!
 
+# Getting your own LDP server
 If you want to install your own server, please check the [[Notes on installing RwwPlay]].
 
+# Learing LDP
 If you want to fully understand what's going on here, here are a few resources to get you going:
 
 * On semantic web:
